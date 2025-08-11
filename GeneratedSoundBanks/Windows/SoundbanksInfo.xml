@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Windows" SchemaVersion="9">
+	<RootPaths>
+		<ProjectRoot>D:\Games\Steam\steamapps\common\MGS_TPP\SnakeBite\MissionCompanion\TppWwiseProject-main\</ProjectRoot>
+		<SourceFilesRoot>D:\Games\Steam\steamapps\common\MGS_TPP\SnakeBite\MissionCompanion\TppWwiseProject-main\.cache\Windows\</SourceFilesRoot>
+		<SoundBanksRoot>D:\Games\Steam\steamapps\common\MGS_TPP\SnakeBite\MissionCompanion\TppWwiseProject-main\GeneratedSoundBanks\Windows\</SoundBanksRoot>
+		<ExternalSourcesInputFile></ExternalSourcesInputFile>
+		<ExternalSourcesOutputRoot>D:\Games\Steam\steamapps\common\MGS_TPP\SnakeBite\MissionCompanion\TppWwiseProject-main\GeneratedSoundBanks\Windows</ExternalSourcesOutputRoot>
+	</RootPaths>
+	<DialogueEvents>
+		<DialogueEvent Id="894968595" Name="DD_s13103">
+			<Argument Id="434268486" Name="chara" />
+			<Argument Id="3703962904" Name="condition" />
+		</DialogueEvent>
+	</DialogueEvents>
+	<StreamedFiles>
+		<File Id="59314463" Language="English(US)">
+			<ShortName>intl3000_1c1010.wav</ShortName>
+			<Path>voices\english(us)\intl3000_1c1010_a57daeff.wem</Path>
+		</File>
+		<File Id="70062096" Language="English(US)">
+			<ShortName>prsn1000_2m1010.wav</ShortName>
+			<Path>voices\english(us)\prsn1000_2m1010_a57daeff.wem</Path>
+		</File>
+		<File Id="88318577" Language="English(US)">
+			<ShortName>intl1000_1f1010.wav</ShortName>
+			<Path>voices\english(us)\intl1000_1f1010_a57daeff.wem</Path>
+		</File>
+		<File Id="92660377" Language="English(US)">
+			<ShortName>prsn1000_2e1010.wav</ShortName>
+			<Path>voices\english(us)\prsn1000_2e1010_a57daeff.wem</Path>
+		</File>
+		<File Id="96871802" Language="English(US)">
+			<ShortName>intl3000_141010.wav</ShortName>
+			<Path>voices\english(us)\intl3000_141010_a57daeff.wem</Path>
+		</File>
+		<File Id="101878154" Language="English(US)">
+			<ShortName>SLTB0z10_3c1010_0_enec.wav</ShortName>
+			<Path>voices\english(us)\sltb0z10_3c1010_0_enec_a57daeff.wem</Path>
+		</File>
+		<File Id="119982890" Language="English(US)">
+			<ShortName>prsn1000_2a1010.wav</ShortName>
+			<Path>voices\english(us)\prsn1000_2a1010_a57daeff.wem</Path>
+		</File>
+		<File Id="143270258" Language="English(US)">
+			<ShortName>intl1000_1j1010.wav</ShortName>
+			<Path>voices\english(us)\intl1000_1j1010_a57daeff.wem</Path>
+		</File>
+		<File Id="151279488" Language="English(US)">
+			<ShortName>intl0z00_111610.wav</ShortName>
+			<Path>voices\english(us)\intl0z00_111610_a57daeff.wem</Path>
+		</File>
+		<File Id="172575377" Language="English(US)">
+			<ShortName>pprg1012_1a1010.wav</ShortName>
+			<Path>voices\english(us)\pprg1012_1a1010_a57daeff.wem</Path>
+		</File>
+		<File Id="219021958" Language="English(US)">
+			<ShortName>rdps2000_151210.wav</ShortName>
+			<Path>voices\english(us)\rdps2000_151210_a57daeff.wem</Path>
+		</File>
+		<File Id="227198206" Language="English(US)">
+			<ShortName>intl3000_1o1010.wav</ShortName>
+			<Path>voices\english(us)\intl3000_1o1010_a57daeff.wem</Path>
+		</File>
+		<File Id="240784379" Language="English(US)">
+			<ShortName>intl0z00_111810.wav</ShortName>
+			<Path>voices\english(us)\intl0z00_111810_a57daeff.wem</Path>
+		</File>
+		<File Id="248123565" Language="English(US)">
+			<ShortName>SLTB0z10_4x1010_0_ened.wav</ShortName>
+			<Path>voices\english(us)\sltb0z10_4x1010_0_ened_a57daeff.wem</Path>
+		</File>
+		<File Id="252221607" Language="English(US)">
+			<ShortName>intl1000_1e1010.wav</ShortName>
+			<Path>voices\english(us)\intl1000_1e1010_a57daeff.wem</Path>
+		</File>
+		<File Id="320154063" Language="English(US)">
+			<ShortName>intl1000_1k1010.wav</ShortName>
+			<Path>voices\english(us)\intl1000_1k1010_a57daeff.wem</Path>
+		</File>
+		<File Id="321214057" Language="English(US)">
+			<ShortName>SLTB0z10_3b1010_0_enec.wav</ShortName>
+			<Path>voices\english(us)\sltb0z10_3b1010_0_enec_a57daeff.wem</Path>
+		</File>
+		<File Id="329304406" Language="English(US)">
+			<ShortName>SLTB0z10_4w1010_0_enec.wav</ShortName>
+			<Path>voices\english(us)\sltb0z10_4w1010_0_enec_a57daeff.wem</Path>
+		</File>
+		<File Id="379555295" Language="English(US)">
+			<ShortName>pprg1001_5f1010.wav</ShortName>
+			<Path>voices\english(us)\pprg1001_5f1010_a57daeff.wem</Path>
+		</File>
+		<File Id="395992167" Language="English(US)">
+			<ShortName>intl0z00_111210.wav</ShortName>
+			<Path>voices\english(us)\intl0z00_111210_a57daeff.wem</Path>
+		</File>
+		<File Id="401851540" Language="English(US)">
+			<ShortName>intl3000_1j1010.wav</ShortName>
+			<Path>voices\english(us)\intl3000_1j1010_a57daeff.wem</Path>
+		</File>
+		<File Id="407575439" Language="English(US)">
+			<ShortName>SLTB0z10_181010_0_enea.wav</ShortName>
+			<Path>voices\english(us)\sltb0z10_181010_0_enea_a57daeff.wem</Path>
+		</File>
+		<File Id="409690546" Language="English(US)">
+			<ShortName>intl0z00_111410.wav</ShortName>
+			<Path>voices\english(us)\intl0z00_111410_a57daeff.wem</Path>
+		</File>
+		<File Id="420080602" Language="English(US)">
+			<ShortName>SLTB0z10_4u1010_0_enea.wav</ShortName>
+			<Path>voices\english(us)\sltb0z10_4u1010_0_enea_a57daeff.wem</Path>
+		</File>
+		<File Id="421974756" Language="English(US)">
+			<ShortName>intl1000_181010.wav</ShortName>
+			<Path>voices\english(us)\intl1000_181010_a57daeff.wem</Path>
+		</File>
+		<File Id="429067500" Language="English(US)">
+			<ShortName>intl1000_1a1010.wav</ShortName>
+			<Path>voices\english(us)\intl1000_1a1010_a57daeff.wem</Path>
+		</File>
+		<File Id="453282844" Language="English(US)">
+			<ShortName>intl1000_191010.wav</ShortName>
+			<Path>voices\english(us)\intl1000_191010_a57daeff.wem</Path>
+		</File>
+		<File Id="497352724" Language="English(US)">
+			<ShortName>rdps1000_131510.wav</ShortName>
+			<Path>voices\english(us)\rdps1000_131510_a57daeff.wem</Path>
+		</File>
+		<File Id="499055945" Language="English(US)">
+			<ShortName>prsn1000_261010.wav</ShortName>
+			<Path>voices\english(us)\prsn1000_261010_a57daeff.wem</Path>
+		</File>
+		<File Id="506413058" Language="English(US)">
+			<ShortName>SLTB0z10_4q1010_0_enea.wav</ShortName>
+			<Path>voices\english(us)\sltb0z10_4q1010_0_enea_a57daeff.wem</Path>
+		</File>
+		<File Id="508426229" Language="English(US)">
+			<ShortName>SLTB0z10_4r1010_0_enec.wav</ShortName>
+			<Path>voices\english(us)\sltb0z10_4r1010_0_enec_a57daeff.wem</Path>
+		</File>
+		<File Id="521257260" Language="English(US)">
+			<ShortName>intl1000_1l2010.wav</ShortName>
+			<Path>voices\english(us)\intl1000_1l2010_a57daeff.wem</Path>
+		</File>
+		<File Id="530891320" Language="English(US)">
+			<ShortName>intl3000_131010.wav</ShortName>
+			<Path>voices\english(us)\intl3000_131010_a57daeff.wem</Path>
+		</File>
+		<File Id="565566353" Language="English(US)">
+			<ShortName>rdps1000_121510.wav</ShortName>
+			<Path>voices\english(us)\rdps1000_121510_a57daeff.wem</Path>
+		</File>
+		<File Id="574197167" Language="English(US)">
+			<ShortName>intl1000_1b1010.wav</ShortName>
+			<Path>voices\english(us)\intl1000_1b1010_a57daeff.wem</Path>
+		</File>
+		<File Id="593369541" Language="English(US)">
+			<ShortName>SLTB0z10_3a1010_0_ened.wav</ShortName>
+			<Path>voices\english(us)\sltb0z10_3a1010_0_ened_a57daeff.wem</Path>
+		</File>
+		<File Id="618892655" Language="English(US)">
+			<ShortName>pprg1001_5e1010.wav</ShortName>
+			<Path>voices\english(us)\pprg1001_5e1010_a57daeff.wem</Path>
+		</File>
+		<File Id="632378731" Language="English(US)">
+			<ShortName>SLTB0z10_501010_0_ened.wav</ShortName>
+			<Path>voices\english(us)\sltb0z10_501010_0_ened_a57daeff.wem</Path>
+		</File>
+		<File Id="633144567" Language="English(US)">
+			<ShortName>intl1000_1n2010.wav</ShortName>
+			<Path>voices\english(us)\intl1000_1n2010_a57daeff.wem</Path>
+		</File>
+		<File Id="651833758" Language="English(US)">
+			<ShortName>intl0z00_111010.wav</ShortName>
+			<Path>voices\english(us)\intl0z00_111010_a57daeff.wem</Path>
+		</File>
+		<File Id="654202020" Language="English(US)">
+			<ShortName>intl1000_1c1010.wav</ShortName>
+			<Path>voices\english(us)\intl1000_1c1010_a57daeff.wem</Path>
+		</File>
+		<File Id="656213661" Language="English(US)">
+			<ShortName>SLTB0z10_4y1010_0_enec.wav</ShortName>
+			<Path>voices\english(us)\sltb0z10_4y1010_0_enec_a57daeff.wem</Path>
+		</File>
+		<File Id="659067597" Language="English(US)">
+			<ShortName>intl0z00_111310.wav</ShortName>
+			<Path>voices\english(us)\intl0z00_111310_a57daeff.wem</Path>
+		</File>
+		<File Id="666940331" Language="English(US)">
+			<ShortName>Abb_GameOver.wav</ShortName>
+			<Path>voices\english(us)\abb_gameover_a57daeff.wem</Path>
+		</File>
+		<File Id="677201707" Language="English(US)">
+			<ShortName>intl1000_1k2010.wav</ShortName>
+			<Path>voices\english(us)\intl1000_1k2010_a57daeff.wem</Path>
+		</File>
+		<File Id="677523319" Language="English(US)">
+			<ShortName>intl0z00_111710.wav</ShortName>
+			<Path>voices\english(us)\intl0z00_111710_a57daeff.wem</Path>
+		</File>
+		<File Id="708510368" Language="English(US)">
+			<ShortName>SLTB0z10_4v1010_0_enec.wav</ShortName>
+			<Path>voices\english(us)\sltb0z10_4v1010_0_enec_a57daeff.wem</Path>
+		</File>
+		<File Id="746568953" Language="English(US)">
+			<ShortName>SLTB0z10_4t1010_0_enec.wav</ShortName>
+			<Path>voices\english(us)\sltb0z10_4t1010_0_enec_a57daeff.wem</Path>
+		</File>
+		<File Id="746595299" Language="English(US)">
+			<ShortName>pprg1001_3u1010.wav</ShortName>
+			<Path>voices\english(us)\pprg1001_3u1010_a57daeff.wem</Path>
+		</File>
+		<File Id="780550219" Language="English(US)">
+			<ShortName>intl1000_1m2010.wav</ShortName>
+			<Path>voices\english(us)\intl1000_1m2010_a57daeff.wem</Path>
+		</File>
+		<File Id="806770186" Language="English(US)">
+			<ShortName>idrd1000_1g1010_0_idroid.wav</ShortName>
+			<Path>voices\english(us)\idrd1000_1g1010_0_idroid_a57daeff.wem</Path>
+		</File>
+		<File Id="822602371" Language="English(US)">
+			<ShortName>SLTB0z10_4z1010_0_enec.wav</ShortName>
+			<Path>voices\english(us)\sltb0z10_4z1010_0_enec_a57daeff.wem</Path>
+		</File>
+		<File Id="826887622" Language="English(US)">
+			<ShortName>SLTB0z10_3d1010_0_ened.wav</ShortName>
+			<Path>voices\english(us)\sltb0z10_3d1010_0_ened_a57daeff.wem</Path>
+		</File>
+		<File Id="833338096" Language="English(US)">
+			<ShortName>pprg1012_191010.wav</ShortName>
+			<Path>voices\english(us)\pprg1012_191010_a57daeff.wem</Path>
+		</File>
+		<File Id="846757088" Language="English(US)">
+			<ShortName>SLTB0z10_4s1010_0_enea.wav</ShortName>
+			<Path>voices\english(us)\sltb0z10_4s1010_0_enea_a57daeff.wem</Path>
+		</File>
+		<File Id="861676648" Language="English(US)">
+			<ShortName>prsn1000_2i1010.wav</ShortName>
+			<Path>voices\english(us)\prsn1000_2i1010_a57daeff.wem</Path>
+		</File>
+		<File Id="898995257" Language="English(US)">
+			<ShortName>intl0z00_111510.wav</ShortName>
+			<Path>voices\english(us)\intl0z00_111510_a57daeff.wem</Path>
+		</File>
+		<File Id="968647435" Language="English(US)">
+			<ShortName>SLTB0z10_3e1010_0_enec.wav</ShortName>
+			<Path>voices\english(us)\sltb0z10_3e1010_0_enec_a57daeff.wem</Path>
+		</File>
+		<File Id="1042107184" Language="English(US)">
+			<ShortName>SLTB0z10_131010_0_ened.wav</ShortName>
+			<Path>voices\english(us)\sltb0z10_131010_0_ened_a57daeff.wem</Path>
+		</File>
+	</StreamedFiles>
+	<SoundBanks>
+		<SoundBank Id="1313337470" Language="English(US)">
+			<ShortName>vox_s13602</ShortName>
+			<Path>English(US)\vox_s13602.bnk</Path>
+			<IncludedEvents />
+			<IncludedDialogueEvents>
+				<DialogueEvent Id="894968595" Name="DD_s13103" />
+			</IncludedDialogueEvents>
+			<ReferencedStreamedFiles>
+				<File Id="666940331" />
+				<File Id="806770186" />
+				<File Id="651833758" />
+				<File Id="395992167" />
+				<File Id="659067597" />
+				<File Id="409690546" />
+				<File Id="898995257" />
+				<File Id="151279488" />
+				<File Id="677523319" />
+				<File Id="240784379" />
+				<File Id="421974756" />
+				<File Id="453282844" />
+				<File Id="429067500" />
+				<File Id="574197167" />
+				<File Id="654202020" />
+				<File Id="252221607" />
+				<File Id="88318577" />
+				<File Id="143270258" />
+				<File Id="320154063" />
+				<File Id="677201707" />
+				<File Id="521257260" />
+				<File Id="780550219" />
+				<File Id="633144567" />
+				<File Id="530891320" />
+				<File Id="96871802" />
+				<File Id="59314463" />
+				<File Id="401851540" />
+				<File Id="227198206" />
+				<File Id="746595299" />
+				<File Id="618892655" />
+				<File Id="379555295" />
+				<File Id="833338096" />
+				<File Id="172575377" />
+				<File Id="499055945" />
+				<File Id="119982890" />
+				<File Id="92660377" />
+				<File Id="861676648" />
+				<File Id="70062096" />
+				<File Id="565566353" />
+				<File Id="497352724" />
+				<File Id="219021958" />
+				<File Id="1042107184" />
+				<File Id="407575439" />
+				<File Id="593369541" />
+				<File Id="321214057" />
+				<File Id="101878154" />
+				<File Id="826887622" />
+				<File Id="968647435" />
+				<File Id="506413058" />
+				<File Id="508426229" />
+				<File Id="846757088" />
+				<File Id="746568953" />
+				<File Id="420080602" />
+				<File Id="708510368" />
+				<File Id="329304406" />
+				<File Id="248123565" />
+				<File Id="656213661" />
+				<File Id="822602371" />
+				<File Id="632378731" />
+			</ReferencedStreamedFiles>
+			<IncludedFullFiles />
+			<IncludedPrefetchFiles />
+			<ExternalSources />
+		</SoundBank>
+		<SoundBank Id="1355168291" Language="SFX">
+			<ShortName>Init</ShortName>
+			<Path>Init.bnk</Path>
+			<IncludedEvents />
+			<IncludedDialogueEvents />
+			<ReferencedStreamedFiles />
+			<IncludedFullFiles />
+			<IncludedPrefetchFiles />
+			<ExternalSources />
+		</SoundBank>
+		<SoundBank Id="2290540853" Language="SFX">
+			<ShortName>bgm_s13602</ShortName>
+			<Path>bgm_s13602.bnk</Path>
+			<IncludedEvents>
+				<Event Id="1877783573" Name="Play_bgm_mg_alarm" />
+				<Event Id="767375016" Name="Play_bgm_mg_credits_ed" />
+				<Event Id="611118112" Name="Play_bgm_mg_go" />
+				<Event Id="714667521" Name="Play_bgm_mg_jingle_op" />
+				<Event Id="2876758851" Name="Play_bgm_mg_phase" />
+				<Event Id="292343314" Name="Play_bgm_mg_PT" />
+				<Event Id="3610184416" Name="Play_bgm_silence" />
+				<Event Id="785473158" Name="Stop_bgm_mg_credits_ed" />
+				<Event Id="1112779607" Name="Stop_bgm_mg_jingle_op" />
+				<Event Id="2683732160" Name="Stop_bgm_mg_PT" />
+			</IncludedEvents>
+			<IncludedDialogueEvents />
+			<ReferencedStreamedFiles />
+			<IncludedFullFiles>
+				<File Id="272058700" Language="SFX">
+					<ShortName>bgm_mg_Alert.wav</ShortName>
+					<Path>sfx\bgm_mg_alert_754db19d.wem</Path>
+				</File>
+				<File Id="1011669236" Language="SFX">
+					<ShortName>bgm_mg_go.wav</ShortName>
+					<Path>sfx\bgm_mg_go_a57daeff.wem</Path>
+				</File>
+				<File Id="48897671" Language="SFX">
+					<ShortName>bgm_mg_tranision_ToAlert.wav</ShortName>
+					<Path>sfx\bgm_mg_tranision_toalert_b3e0e986.wem</Path>
+				</File>
+				<File Id="566875845" Language="SFX">
+					<ShortName>bgm_phase_lowhealth.wav</ShortName>
+					<Path>sfx\bgm_phase_lowhealth_dfbaa24a.wem</Path>
+				</File>
+				<File Id="558190902" Language="SFX">
+					<ShortName>bgm_s13602_credits_ed.wav</ShortName>
+					<Path>sfx\bgm_s13602_credits_ed_9e6afd80.wem</Path>
+				</File>
+				<File Id="1004589859" Language="SFX">
+					<ShortName>bgm_TelopJingle_op.wav</ShortName>
+					<Path>sfx\bgm_telopjingle_op_a57daeff.wem</Path>
+				</File>
+				<File Id="297983663" Language="SFX">
+					<ShortName>Caution.wav</ShortName>
+					<Path>sfx\caution_6f491a55.wem</Path>
+				</File>
+				<File Id="121417533" Language="SFX">
+					<ShortName>EndGame_.wav</ShortName>
+					<Path>sfx\endgame__7257d738.wem</Path>
+				</File>
+				<File Id="176119107" Language="SFX">
+					<ShortName>silence.wav</ShortName>
+					<Path>sfx\silence_07b5b08f.wem</Path>
+				</File>
+				<File Id="1024324789" Language="SFX">
+					<ShortName>SneakCaution.wav</ShortName>
+					<Path>sfx\sneakcaution_6f491a55.wem</Path>
+				</File>
+			</IncludedFullFiles>
+			<IncludedPrefetchFiles />
+			<ExternalSources />
+		</SoundBank>
+	</SoundBanks>
+</SoundBanksInfo>

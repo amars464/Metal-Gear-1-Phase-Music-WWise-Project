@@ -1,0 +1,24 @@
+Event	ID	Name			Wwise Object Path	Notes
+	292343314	Play_bgm_mg_PT			\s13602_MusicEvents\bgm_events\Play_bgm_mg_PT	
+	611118112	Play_bgm_mg_go			\s13602_MusicEvents\bgm_events\Play_bgm_mg_go	
+	714667521	Play_bgm_mg_jingle_op			\s13602_MusicEvents\bgm_events\Play_bgm_mg_jingle_op	
+	767375016	Play_bgm_mg_credits_ed			\s13602_MusicEvents\bgm_events\Play_bgm_mg_credits_ed	
+	785473158	Stop_bgm_mg_credits_ed			\s13602_MusicEvents\bgm_events\Stop_bgm_mg_credits_ed	
+	1112779607	Stop_bgm_mg_jingle_op			\s13602_MusicEvents\bgm_events\Stop_bgm_mg_jingle_op	
+	1877783573	Play_bgm_mg_alarm			\s13602_MusicEvents\bgm_events\Play_bgm_mg_alarm	
+	2683732160	Stop_bgm_mg_PT			\s13602_MusicEvents\bgm_events\Stop_bgm_mg_PT	
+	2876758851	Play_bgm_mg_phase			\s13602_MusicEvents\bgm_phase_events\Play_bgm_mg_phase	
+	3610184416	Play_bgm_silence			\s13602_MusicEvents\bgm_events\Play_bgm_silence	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	48897671	bgm_mg_tranision_ToAlert	D:\Games\Steam\steamapps\common\MGS_TPP\SnakeBite\MissionCompanion\TppWwiseProject-main\.cache\Windows\sfx\bgm_mg_tranision_toalert_b3e0e986.wem		\Interactive Music Hierarchy\s13602_music\msc_bgm_phase\mpc_bgm_phase_alert\bgm_mg_tranision_ToAlert\bgm_mg_tranision_ToAlert		14372
+	121417533	EndGame_	D:\Games\Steam\steamapps\common\MGS_TPP\SnakeBite\MissionCompanion\TppWwiseProject-main\.cache\Windows\sfx\endgame__7257d738.wem		\Interactive Music Hierarchy\s13602_music\msp_bgm_PT\EndGame_\EndGame_		964685
+	176119107	silence	D:\Games\Steam\steamapps\common\MGS_TPP\SnakeBite\MissionCompanion\TppWwiseProject-main\.cache\Windows\sfx\silence_07b5b08f.wem		\Interactive Music Hierarchy\s13602_music\bgm_silence\silence		5554
+	272058700	bgm_mg_Alert	D:\Games\Steam\steamapps\common\MGS_TPP\SnakeBite\MissionCompanion\TppWwiseProject-main\.cache\Windows\sfx\bgm_mg_alert_754db19d.wem		\Interactive Music Hierarchy\s13602_music\msc_bgm_phase\mpc_bgm_phase_alert\bgm_mg_Alert\bgm_mg_Alert		593401
+	297983663	bgm_mg_Caution	D:\Games\Steam\steamapps\common\MGS_TPP\SnakeBite\MissionCompanion\TppWwiseProject-main\.cache\Windows\sfx\caution_6f491a55.wem		\Interactive Music Hierarchy\s13602_music\msc_bgm_phase\mpc_bgm_phase_caution\bgm_mg_Caution\bgm_mg_Caution		645460
+	558190902	bgm_s13602_credits_ed	D:\Games\Steam\steamapps\common\MGS_TPP\SnakeBite\MissionCompanion\TppWwiseProject-main\.cache\Windows\sfx\bgm_s13602_credits_ed_9e6afd80.wem		\Interactive Music Hierarchy\s13602_music\bgm_s13602_credits_ed\bgm_s13602_credits_ed		1350677
+	566875845	bgm_phase_lowhealth	D:\Games\Steam\steamapps\common\MGS_TPP\SnakeBite\MissionCompanion\TppWwiseProject-main\.cache\Windows\sfx\bgm_phase_lowhealth_dfbaa24a.wem		\Interactive Music Hierarchy\s13602_music\msc_bgm_phase\mpc_bgm_phase_lowhealth\bgm_phase_lowhealth\bgm_phase_lowhealth		51245
+	1004589859	bgm_TelopJingle_op	D:\Games\Steam\steamapps\common\MGS_TPP\SnakeBite\MissionCompanion\TppWwiseProject-main\.cache\Windows\sfx\bgm_telopjingle_op_a57daeff.wem		\Actor-Mixer Hierarchy\Default Work Unit\bgm\bgm_Parent\s13103_TelopJingle_op\bgm_TelopJingle_op		147390
+	1011669236	bgm_mg_go	D:\Games\Steam\steamapps\common\MGS_TPP\SnakeBite\MissionCompanion\TppWwiseProject-main\.cache\Windows\sfx\bgm_mg_go_a57daeff.wem		\Actor-Mixer Hierarchy\Default Work Unit\bgm\bgm_Parent\s13103_TelopJingle_op\bgm_mg_go		122721
+	1024324789	bgm_mg_SneakCaution	D:\Games\Steam\steamapps\common\MGS_TPP\SnakeBite\MissionCompanion\TppWwiseProject-main\.cache\Windows\sfx\sneakcaution_6f491a55.wem		\Interactive Music Hierarchy\s13602_music\msc_bgm_phase\mpc_bgm_phase_sneak\bgm_mg_SneakCaution\bgm_mg_SneakCaution		628984
+
