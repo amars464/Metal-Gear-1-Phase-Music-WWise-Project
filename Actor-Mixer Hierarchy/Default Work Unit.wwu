@@ -6957,6 +6957,13 @@
 				<Folder Name="bgm" ID="{87FDF431-C308-40BC-BE82-A75CB67B6863}" ShortID="356932331">
 					<ChildrenList>
 						<ActorMixer Name="bgm_Parent" ID="{2D30C765-4DED-4C18-9D0A-EB36826DB237}" ShortID="331239686">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-12</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
 							<ReferenceList>
 								<Reference Name="OutputBus">
 									<ObjectRef Name="axfywjh" ID="{72416A74-69D7-47CA-BF1F-9DFA7F997548}" WorkUnitID="{241866C0-1C2C-4254-A297-E256F1463BE6}" />
@@ -6965,49 +6972,23 @@
 							<ChildrenList>
 								<Folder Name="s13103_TelopJingle_op" ID="{2442987A-CB57-4FE9-99AE-773940CEDCBE}" ShortID="867606002">
 									<ChildrenList>
-										<Sound Name="bgm_TelopJingle_op" ID="{7F4702B1-3027-4307-8EFB-5966C4F5D810}" ShortID="1060408274" Type="SoundFX">
-											<PropertyList>
-												<Property Name="Volume" Type="Real64">
-													<ValueList>
-														<Value>6</Value>
-													</ValueList>
-												</Property>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="OutputBus">
-													<ObjectRef Name="music_main_bus" ID="{D258E635-C79F-40D2-A142-2DC38AC77393}" WorkUnitID="{241866C0-1C2C-4254-A297-E256F1463BE6}" />
-												</Reference>
-											</ReferenceList>
-											<ChildrenList>
-												<AudioFileSource Name="bgm_TelopJingle_op" ID="{2DF3D7EE-AC37-4DAB-9813-55A23A086B77}" ShortID="1004589859">
-													<Language>SFX</Language>
-													<AudioFile>bgm_TelopJingle_op.wav</AudioFile>
-												</AudioFileSource>
-											</ChildrenList>
-											<ConversionInfo>
-												<ConversionRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" />
-											</ConversionInfo>
-											<ActiveSourceList>
-												<ActiveSource Name="bgm_TelopJingle_op" ID="{2DF3D7EE-AC37-4DAB-9813-55A23A086B77}" Platform="Linked" />
-											</ActiveSourceList>
-										</Sound>
-										<Sound Name="bgm_mg_go" ID="{C185A165-E394-476E-8018-D85606CBF693}" ShortID="261459289" Type="SoundFX">
+										<Sound Name="heli" ID="{DD6DE9F7-764E-429D-85C5-1CEF73DD7741}" ShortID="393291621" Type="SoundFX">
 											<ReferenceList>
 												<Reference Name="OutputBus">
 													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{241866C0-1C2C-4254-A297-E256F1463BE6}" />
 												</Reference>
 											</ReferenceList>
 											<ChildrenList>
-												<AudioFileSource Name="bgm_mg_go" ID="{34F02E0A-6761-4CD9-936B-F0442B0E6C41}" ShortID="1011669236">
+												<AudioFileSource Name="heli" ID="{A43CCAE4-51A3-4B1B-A885-1A53A704B84A}" ShortID="1036522690">
 													<Language>SFX</Language>
-													<AudioFile>bgm_mg_go.wav</AudioFile>
+													<AudioFile>heli.wav</AudioFile>
 												</AudioFileSource>
 											</ChildrenList>
 											<ConversionInfo>
 												<ConversionRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" />
 											</ConversionInfo>
 											<ActiveSourceList>
-												<ActiveSource Name="bgm_mg_go" ID="{34F02E0A-6761-4CD9-936B-F0442B0E6C41}" Platform="Linked" />
+												<ActiveSource Name="heli" ID="{A43CCAE4-51A3-4B1B-A885-1A53A704B84A}" Platform="Linked" />
 											</ActiveSourceList>
 										</Sound>
 									</ChildrenList>

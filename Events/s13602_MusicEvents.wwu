@@ -20,26 +20,12 @@
 				</Folder>
 				<Folder Name="bgm_events" ID="{0DA11F37-9C82-49E4-B5C0-0AD923740900}" ShortID="374108512">
 					<ChildrenList>
-						<Event Name="Stop_bgm_mg_credits_ed" ID="{4E436244-A5E0-4A23-86C6-34AEA04F8BE7}">
-							<ChildrenList>
-								<Action Name="Stop" ID="{701CF055-EC66-49F8-9551-717F42CE6932}" ShortID="515218429" Type="Stop" Scope="One" Global="false">
-									<PropertyList>
-										<Property Name="FadeTime" Type="Real64" Value="3" />
-									</PropertyList>
-									<ElementList>
-										<Element ID="{31392BF8-8B39-4BF9-925C-6FA9F8BCB3E7}" Global="false">
-											<ObjectRef Name="bgm_s13602_credits_ed" ID="{65495DC2-1B98-4D9E-855B-8117B78DF7DA}" WorkUnitID="{95CD71DE-92BD-477F-AEF7-15016851A725}" />
-										</Element>
-									</ElementList>
-								</Action>
-							</ChildrenList>
-						</Event>
 						<Event Name="Play_bgm_mg_jingle_op" ID="{2F360045-2996-468E-83D5-1C74D60859DA}">
 							<ChildrenList>
 								<Action Name="Play" ID="{626A0B6F-273E-4CCF-BD2F-D40E9F5E31B6}" ShortID="427347324" Type="Play" Scope="One" Global="false">
 									<ElementList>
 										<Element ID="{A6C2EFD7-A1EC-4695-8E4C-A811A99F2BE0}" Global="false">
-											<ObjectRef Name="bgm_TelopJingle_op" ID="{7F4702B1-3027-4307-8EFB-5966C4F5D810}" WorkUnitID="{B4B80FD3-6803-44EA-B5E6-FA013A325D84}" />
+											<ObjectRef Name="heli" ID="{DD6DE9F7-764E-429D-85C5-1CEF73DD7741}" WorkUnitID="{B4B80FD3-6803-44EA-B5E6-FA013A325D84}" />
 										</Element>
 									</ElementList>
 								</Action>
@@ -50,60 +36,7 @@
 								<Action Name="Stop" ID="{D36377A2-D6CB-459E-B8AC-BAC12920A6EF}" ShortID="419641866" Type="Stop" Scope="One" Global="false">
 									<ElementList>
 										<Element ID="{1042C20D-D0B5-43D0-A166-C1D00AC4F6F5}" Global="false">
-											<ObjectRef Name="bgm_TelopJingle_op" ID="{7F4702B1-3027-4307-8EFB-5966C4F5D810}" WorkUnitID="{B4B80FD3-6803-44EA-B5E6-FA013A325D84}" />
-										</Element>
-									</ElementList>
-								</Action>
-							</ChildrenList>
-						</Event>
-						<Event Name="Play_bgm_mg_credits_ed" ID="{9EA429F5-4494-41CB-8DB9-1D21422D471B}">
-							<ChildrenList>
-								<Action Name="Play" ID="{14C2441D-9565-41E4-8E4D-E6E1953BD79F}" ShortID="710859292" Type="Play" Scope="One" Global="false">
-									<ElementList>
-										<Element ID="{259D1744-4235-4164-B4A9-285A3F45276D}" Global="false">
-											<ObjectRef Name="bgm_s13602_credits_ed" ID="{65495DC2-1B98-4D9E-855B-8117B78DF7DA}" WorkUnitID="{95CD71DE-92BD-477F-AEF7-15016851A725}" />
-										</Element>
-									</ElementList>
-								</Action>
-							</ChildrenList>
-						</Event>
-						<Event Name="Play_bgm_mg_PT" ID="{125ACCE2-F6BA-4226-9311-6C34BBFB9E61}">
-							<ChildrenList>
-								<Action Name="Play" ID="{11CC4DF7-031E-4646-8AE7-63850B1C2A7E}" ShortID="839688915" Type="Play" Scope="One" Global="false">
-									<PropertyList>
-										<Property Name="FadeTime" Type="Real64">
-											<ModifierList>
-												<ModifierInfo>
-													<Modifier Name="" ID="{4EC046A7-EA72-4E06-A3FD-39B2CB1FAEC2}" />
-												</ModifierInfo>
-											</ModifierList>
-										</Property>
-									</PropertyList>
-									<ElementList>
-										<Element ID="{ECBC0943-9662-4301-B79E-6079E159CD70}" Global="false">
-											<ObjectRef Name="EndGame_" ID="{1491A405-E6AA-4E0D-A653-C956A239BEAD}" WorkUnitID="{95CD71DE-92BD-477F-AEF7-15016851A725}" />
-										</Element>
-									</ElementList>
-								</Action>
-							</ChildrenList>
-						</Event>
-						<Event Name="Stop_bgm_mg_PT" ID="{E157BAA0-E8BC-4325-84EA-4308AE200BA1}">
-							<ChildrenList>
-								<Action Name="Stop" ID="{E6501601-FB95-42B5-B3C8-2870BA069038}" ShortID="58734188" Type="Stop" Scope="One" Global="false">
-									<ElementList>
-										<Element ID="{4B492C04-E808-42C0-AF28-CABF6654FB39}" Global="false">
-											<ObjectRef Name="msp_bgm_PT" ID="{D9E0FB2D-DA6E-4EB8-8BF2-E1736716E921}" WorkUnitID="{95CD71DE-92BD-477F-AEF7-15016851A725}" />
-										</Element>
-									</ElementList>
-								</Action>
-							</ChildrenList>
-						</Event>
-						<Event Name="Play_bgm_mg_go" ID="{D9F10117-E0D8-48D5-8686-6C6680EDA136}">
-							<ChildrenList>
-								<Action Name="Play" ID="{E3372676-BB7A-4A2D-98BE-EBB7390B9809}" ShortID="554841866" Type="Play" Scope="One" Global="false">
-									<ElementList>
-										<Element ID="{48F048FA-A1C5-4640-BB3A-D2EA315042A5}" Global="false">
-											<ObjectRef Name="bgm_mg_go" ID="{C185A165-E394-476E-8018-D85606CBF693}" WorkUnitID="{B4B80FD3-6803-44EA-B5E6-FA013A325D84}" />
+											<ObjectRef Name="heli" ID="{DD6DE9F7-764E-429D-85C5-1CEF73DD7741}" WorkUnitID="{B4B80FD3-6803-44EA-B5E6-FA013A325D84}" />
 										</Element>
 									</ElementList>
 								</Action>
@@ -115,17 +48,6 @@
 									<ElementList>
 										<Element ID="{1D8227E1-4913-44B6-AF41-606B9D92CE7D}" Global="false">
 											<ObjectRef Name="bgm_silence" ID="{E3498904-F0CB-45BF-A983-5D9A4FFCEF4F}" WorkUnitID="{95CD71DE-92BD-477F-AEF7-15016851A725}" />
-										</Element>
-									</ElementList>
-								</Action>
-							</ChildrenList>
-						</Event>
-						<Event Name="Play_bgm_mg_alarm" ID="{5CA47689-8079-4476-A7B4-007FA71055BF}">
-							<ChildrenList>
-								<Action Name="Play" ID="{7F4DE27D-6444-4A85-9BE8-6B5443D63D96}" ShortID="671645445" Type="Play" Scope="One" Global="false">
-									<ElementList>
-										<Element ID="{55C9DB4C-60A2-4325-9270-EF1C0DD64B2B}" Global="false">
-											<ObjectRef Name="bgm_phase_lowhealth" ID="{ECEB2B53-767A-4C78-B381-8F8186242525}" WorkUnitID="{95CD71DE-92BD-477F-AEF7-15016851A725}" />
 										</Element>
 									</ElementList>
 								</Action>

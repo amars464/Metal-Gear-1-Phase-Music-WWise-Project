@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ValidationCache Version="1" SchemaVersion="62">
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\Actor-Mixer Hierarchy\Default Work Unit.wwu" DateLow="263829009" DateHigh="31200207" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\Attenuations\Default Work Unit.wwu" DateLow="2727787904" DateHigh="31123801" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\Conversion Settings\Default Work Unit.wwu" DateLow="2727787904" DateHigh="31123801" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\Conversion Settings\Factory Conversion Settings.wwu" DateLow="2727787904" DateHigh="31123801" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\Dynamic Dialogue\Default Work Unit.wwu" DateLow="2727787904" DateHigh="31123801" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\Effects\Default Work Unit.wwu" DateLow="2727787904" DateHigh="31123801" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\Events\Default Work Unit.wwu" DateLow="2727787904" DateHigh="31123801" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\Events\s13602_MusicEvents.wwu" DateLow="4035458287" DateHigh="31200196" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\Game Parameters\Default Work Unit.wwu" DateLow="2727787904" DateHigh="31123801" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\Game Parameters\Factory SoundSeed Air Game Syncs.wwu" DateLow="2727787904" DateHigh="31123801" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\Interactive Music Hierarchy\Default Work Unit.wwu" DateLow="2727787904" DateHigh="31123801" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\Interactive Music Hierarchy\s13602_music.wwu" DateLow="264089071" DateHigh="31200207" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\Master-Mixer Hierarchy\Default Work Unit.wwu" DateLow="2727787904" DateHigh="31123801" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\Mixing Sessions\Default Work Unit.wwu" DateLow="2727787904" DateHigh="31123801" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\Presets\Default Work Unit.wwu" DateLow="2727787904" DateHigh="31123801" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\Queries\Default Work Unit.wwu" DateLow="2727787904" DateHigh="31123801" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\s13103.Andy.wsettings" DateLow="3117604062" DateHigh="31200218" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\s13103.wproj" DateLow="3516179213" DateHigh="31197481" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\SoundBanks\Default Work Unit.wwu" DateLow="3516539311" DateHigh="31197481" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\Soundcaster Sessions\Default Work Unit.wwu" DateLow="2727787904" DateHigh="31123801" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\States\Default Work Unit.wwu" DateLow="2727787904" DateHigh="31123801" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\Switches\Default Work Unit.wwu" DateLow="2727787904" DateHigh="31123801" />
+	<ValidationCacheItem File="C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\Triggers\Default Work Unit.wwu" DateLow="2727787904" DateHigh="31123801" />
+</ValidationCache>

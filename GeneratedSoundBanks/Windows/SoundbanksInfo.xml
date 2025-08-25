@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" SchemaVersion="9">
 	<RootPaths>
-		<ProjectRoot>D:\Games\Steam\steamapps\common\MGS_TPP\SnakeBite\MissionCompanion\TppWwiseProject-main\</ProjectRoot>
-		<SourceFilesRoot>D:\Games\Steam\steamapps\common\MGS_TPP\SnakeBite\MissionCompanion\TppWwiseProject-main\.cache\Windows\</SourceFilesRoot>
-		<SoundBanksRoot>D:\Games\Steam\steamapps\common\MGS_TPP\SnakeBite\MissionCompanion\TppWwiseProject-main\GeneratedSoundBanks\Windows\</SoundBanksRoot>
+		<ProjectRoot>C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\</ProjectRoot>
+		<SourceFilesRoot>C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\.cache\Windows\</SourceFilesRoot>
+		<SoundBanksRoot>C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\GeneratedSoundBanks\Windows\</SoundBanksRoot>
 		<ExternalSourcesInputFile></ExternalSourcesInputFile>
-		<ExternalSourcesOutputRoot>D:\Games\Steam\steamapps\common\MGS_TPP\SnakeBite\MissionCompanion\TppWwiseProject-main\GeneratedSoundBanks\Windows</ExternalSourcesOutputRoot>
+		<ExternalSourcesOutputRoot>C:\Users\Andy\Documents\GitHub\Metal-Gear-1-Phase-Music-WWise-Project\GeneratedSoundBanks\Windows</ExternalSourcesOutputRoot>
 	</RootPaths>
 	<DialogueEvents>
 		<DialogueEvent Id="894968595" Name="DD_s13103">
@@ -338,59 +338,53 @@
 			<ShortName>bgm_s13602</ShortName>
 			<Path>bgm_s13602.bnk</Path>
 			<IncludedEvents>
-				<Event Id="1877783573" Name="Play_bgm_mg_alarm" />
-				<Event Id="767375016" Name="Play_bgm_mg_credits_ed" />
-				<Event Id="611118112" Name="Play_bgm_mg_go" />
 				<Event Id="714667521" Name="Play_bgm_mg_jingle_op" />
 				<Event Id="2876758851" Name="Play_bgm_mg_phase" />
-				<Event Id="292343314" Name="Play_bgm_mg_PT" />
 				<Event Id="3610184416" Name="Play_bgm_silence" />
-				<Event Id="785473158" Name="Stop_bgm_mg_credits_ed" />
 				<Event Id="1112779607" Name="Stop_bgm_mg_jingle_op" />
-				<Event Id="2683732160" Name="Stop_bgm_mg_PT" />
 			</IncludedEvents>
 			<IncludedDialogueEvents />
 			<ReferencedStreamedFiles />
 			<IncludedFullFiles>
-				<File Id="272058700" Language="SFX">
-					<ShortName>bgm_mg_Alert.wav</ShortName>
-					<Path>sfx\bgm_mg_alert_754db19d.wem</Path>
+				<File Id="521721427" Language="SFX">
+					<ShortName>Alert intro.wav</ShortName>
+					<Path>sfx\alert intro_43ed4f91.wem</Path>
 				</File>
-				<File Id="1011669236" Language="SFX">
-					<ShortName>bgm_mg_go.wav</ShortName>
-					<Path>sfx\bgm_mg_go_a57daeff.wem</Path>
+				<File Id="366390125" Language="SFX">
+					<ShortName>alert.wav</ShortName>
+					<Path>sfx\alert_b419605c.wem</Path>
 				</File>
-				<File Id="48897671" Language="SFX">
-					<ShortName>bgm_mg_tranision_ToAlert.wav</ShortName>
-					<Path>sfx\bgm_mg_tranision_toalert_b3e0e986.wem</Path>
+				<File Id="779842788" Language="SFX">
+					<ShortName>ctn intro.wav</ShortName>
+					<Path>sfx\ctn intro_5c036d97.wem</Path>
 				</File>
-				<File Id="566875845" Language="SFX">
-					<ShortName>bgm_phase_lowhealth.wav</ShortName>
-					<Path>sfx\bgm_phase_lowhealth_dfbaa24a.wem</Path>
+				<File Id="109185092" Language="SFX">
+					<ShortName>ctn.wav</ShortName>
+					<Path>sfx\ctn_533b0a7d.wem</Path>
 				</File>
-				<File Id="558190902" Language="SFX">
-					<ShortName>bgm_s13602_credits_ed.wav</ShortName>
-					<Path>sfx\bgm_s13602_credits_ed_9e6afd80.wem</Path>
+				<File Id="172236897" Language="SFX">
+					<ShortName>evd intro.wav</ShortName>
+					<Path>sfx\evd intro_9fec2c18.wem</Path>
 				</File>
-				<File Id="1004589859" Language="SFX">
-					<ShortName>bgm_TelopJingle_op.wav</ShortName>
-					<Path>sfx\bgm_telopjingle_op_a57daeff.wem</Path>
+				<File Id="768976753" Language="SFX">
+					<ShortName>evd.wav</ShortName>
+					<Path>sfx\evd_2034885a.wem</Path>
 				</File>
-				<File Id="297983663" Language="SFX">
-					<ShortName>Caution.wav</ShortName>
-					<Path>sfx\caution_6f491a55.wem</Path>
-				</File>
-				<File Id="121417533" Language="SFX">
-					<ShortName>EndGame_.wav</ShortName>
-					<Path>sfx\endgame__7257d738.wem</Path>
+				<File Id="1036522690" Language="SFX">
+					<ShortName>heli.wav</ShortName>
+					<Path>sfx\heli_a57daeff.wem</Path>
 				</File>
 				<File Id="176119107" Language="SFX">
 					<ShortName>silence.wav</ShortName>
 					<Path>sfx\silence_07b5b08f.wem</Path>
 				</File>
-				<File Id="1024324789" Language="SFX">
-					<ShortName>SneakCaution.wav</ShortName>
-					<Path>sfx\sneakcaution_6f491a55.wem</Path>
+				<File Id="636231898" Language="SFX">
+					<ShortName>sneak intro.wav</ShortName>
+					<Path>sfx\sneak intro_f9d76609.wem</Path>
+				</File>
+				<File Id="355463761" Language="SFX">
+					<ShortName>sneak.wav</ShortName>
+					<Path>sfx\sneak_8f878702.wem</Path>
 				</File>
 			</IncludedFullFiles>
 			<IncludedPrefetchFiles />
